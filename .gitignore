@@ -1,0 +1,29 @@
+# Secrets & Environment configuration
+.env
+*.env
+
+# Local Python runtime & Virtual environments
+.python/
+.python-runtime.zip
+.venv/
+venv/
+ENV/
+env/
+
+# Python bytecode & cache files
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# Generated RAG data & persistent Chroma vector database
+data/chroma_db/*
+!data/chroma_db/.gitkeep
+data/raw_pages/*.json
+!data/raw_pages/.gitkeep
+
+# IDE configuration & logs
+.vscode/
+.idea/
+.DS_Store
+*.log
